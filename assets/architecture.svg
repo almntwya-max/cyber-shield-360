@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" font-family="Segoe UI, Tahoma, Arial, sans-serif">
+  <rect width="960" height="520" fill="#0b1220"/>
+  <text x="480" y="48" text-anchor="middle" font-size="30" font-weight="bold" fill="#e8eefc">Cyber Shield 360</text>
+  <text x="480" y="78" text-anchor="middle" font-size="16" fill="#9fb3d9">قاهر الظلام — أمن سيبراني سنة ثالثة</text>
+
+  <g font-size="17" fill="#e8eefc" text-anchor="middle">
+    <rect x="60" y="120" width="250" height="90" rx="14" fill="#16233f" stroke="#2f6fed"/>
+    <text x="185" y="158">Honeypot Deception</text>
+    <text x="185" y="184" font-size="14" fill="#9fb3d9">SSH · HTTP · Telnet decoys</text>
+
+    <rect x="355" y="120" width="250" height="90" rx="14" fill="#16233f" stroke="#2f6fed"/>
+    <text x="480" y="158">AI Chat Trap</text>
+    <text x="480" y="184" font-size="14" fill="#9fb3d9">Ollama/LLaMA + local fallback</text>
+
+    <rect x="650" y="120" width="250" height="90" rx="14" fill="#16233f" stroke="#2f6fed"/>
+    <text x="775" y="158">Threat Classifier</text>
+    <text x="775" y="184" font-size="14" fill="#9fb3d9">Internal / External · severity</text>
+
+    <rect x="60" y="260" width="250" height="90" rx="14" fill="#16233f" stroke="#00b894"/>
+    <text x="185" y="298">UEBA</text>
+    <text x="185" y="324" font-size="14" fill="#9fb3d9">IsolationForest anomaly detection</text>
+
+    <rect x="355" y="260" width="250" height="90" rx="14" fill="#16233f" stroke="#00b894"/>
+    <text x="480" y="298">FastAPI Core</text>
+    <text x="480" y="324" font-size="14" fill="#9fb3d9">Auth · Alerts · Threats · Vulns</text>
+
+    <rect x="650" y="260" width="250" height="90" rx="14" fill="#16233f" stroke="#00b894"/>
+    <text x="775" y="298">Integrations</text>
+    <text x="775" y="324" font-size="14" fill="#9fb3d9">Nessus · Wazuh · Telegram · Email</text>
+
+    <rect x="255" y="400" width="450" height="80" rx="14" fill="#1d2f52" stroke="#f5b041"/>
+    <text x="480" y="434">Bilingual Live Dashboard</text>
+    <text x="480" y="458" font-size="14" fill="#9fb3d9">Arabic RTL / English LTR · WebSocket alerts</text>
+  </g>
+
+  <g stroke="#3d5a8a" stroke-width="2">
+    <line x1="185" y1="210" x2="430" y2="260"/>
+    <line x1="480" y1="210" x2="480" y2="260"/>
+    <line x1="775" y1="210" x2="530" y2="260"/>
+    <line x1="480" y1="350" x2="480" y2="400"/>
+  </g>
+</svg>
