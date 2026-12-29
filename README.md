@@ -9,6 +9,13 @@
 > full source code. The complete code is delivered to buyers through a
 > private repository after payment.
 
+نظام مراقبة أمنية وكشف تهديدات للشركات: مركز عمليات أمنية SOC
+وإدارة أحداث ومعلومات أمنية SIEM خفيف، مصائد خداع Honeypots،
+تحليل سلوك المستخدم UEBA، مراقبة شبكة وأجهزة وكاميرات، ولوحة
+عربية/إنجليزية. Security monitoring and threat detection platform
+for companies: SOC / SIEM-style alerts, honeypots, UEBA, network
+monitoring, and an Arabic/English dashboard.
+
 ![معمارية Cyber Shield 360](assets/architecture.svg)
 
 ## معاينة لوحة التحكم
